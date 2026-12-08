@@ -1,0 +1,12 @@
+{
+  "name": "super-derbi-online-server",
+  "version": "1.0.0",
+  "description": "Süper Derbi 2D Online WebSocket Sunucusu",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
